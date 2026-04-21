@@ -5,6 +5,8 @@ A visual drag-and-drop HR Workflow Designer built with React, TypeScript, and Re
 ![React](https://img.shields.io/badge/React-18-blue) ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue) ![React Flow](https://img.shields.io/badge/@xyflow/react-12-purple) ![Zustand](https://img.shields.io/badge/Zustand-5-orange) ![Vite](https://img.shields.io/badge/Vite-6-yellow)
 
 ---
+live demo - https://hr-workflow-designer-pi.vercel.app/
+---
 
 ## How to Run
 
